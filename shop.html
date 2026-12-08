@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — Glowra</title>
+<meta name="description" content="Browse all Glowra skincare products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<div class="loader"><i></i></div>
+<div id="site-header"></div>
+<section class="page-hero"><div class="blob b1" style="opacity:.35"></div><div class="container" style="position:relative"><span class="eyebrow">The collection</span><h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Shop all skincare</h1><div class="crumbs"><a href="index.html">Home</a> / Shop</div></div></section>
+<section class="section" style="padding-top:50px"><div class="container">
+  <div class="shop-bar"><div class="chips" id="chips"></div>
+    <div class="shop-tools"><input class="input" id="search" type="search" placeholder="Search products…" aria-label="Search">
+      <select class="input" id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option></select></div></div>
+  <p id="count" style="color:var(--ink-soft);margin-bottom:22px"></p>
+  <div class="product-grid" id="shopGrid"></div>
+</div></section>
+<div id="site-footer"></div>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
